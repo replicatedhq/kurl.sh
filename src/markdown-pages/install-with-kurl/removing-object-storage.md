@@ -90,4 +90,4 @@ The automated migration is a configuration cutover, not a data migration:
 
 The migration prompts for confirmation before making any changes, so take a fresh backup to an external location first if you need the pre-upgrade snapshots. The prompt can be bypassed by running the installer with the `yes` flag; non-interactive runs decline automatically before any change is made. Every step of the migration is idempotent, so a failed run can simply be re-run.
 
-For more information, see the [Velero 1.16 to 1.17 upgrade guide](https://community.replicated.com/t/upgrade-guide-velero-1-16-to-1-17-on-kurl-kots-with-lvp-snapshots/1647) in the Replicated community.
+After the migration, snapshots go to the in-cluster object store. To keep storing snapshots at the previous Host Path or NFS location, select that destination again under **Snapshots > Settings** in the Admin Console. KOTS then stores snapshots there through its own MinIO instance.
