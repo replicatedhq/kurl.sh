@@ -6542,6 +6542,13 @@ dompurify@3.4.8, dompurify@^3.3.3, dompurify@^3.4.16:
   optionalDependencies:
     "@types/trusted-types" "^2.0.7"
 
+dompurify@^3.5.1:
+  version "3.5.1"
+  resolved "https://registry.yarnpkg.com/dompurify/-/dompurify-3.5.1.tgz#554f0ec067e61a0952c4d922e4a89b0809331558"
+  integrity sha512-9fRTM0QJhaSDzR2y4Ym59AW3J3wvNIsQrFQmDilCsExEA/Daks2t5UXh75tE38PB7v8S2/3+JP1UT89Zo9YvEg==
+  optionalDependencies:
+    "@types/trusted-types" "^2.0.7"
+
 domutils@^2.5.2, domutils@^2.8.0:
   version "2.8.0"
   resolved "https://registry.yarnpkg.com/domutils/-/domutils-2.8.0.tgz#4437def5db6e2d1f5d6ee859bd95ca7d02048135"
